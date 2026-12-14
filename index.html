@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMMA OSTORERO | Máster en Dirección Turística — Curriculum Vitae</title>
+    
+    <!-- Google Fonts: Tipografía Editorial Serif (Cormorant Garamond) + Sans-Serif Limpia (Montserrat) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuración personalizada de Tailwind con la paleta Estée Lauder Luxury -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'el-navy': '#041E42',       /* Azul marino profundo icónico */
+                        'el-cream': '#FAF8F5',      /* Marfil / Crema editorial suave */
+                        'el-gold': '#C5A059',       /* Dorado champán sutil */
+                        'el-charcoal': '#111111',   /* Negro carbón para lectura */
+                        'el-slate': '#555555',      /* Gris pizarra elegante */
+                        'el-border': '#E5E2DC',     /* Línea divisoria ultrafina */
+                    },
+                    fontFamily: {
+                        'serif': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        'sans': ['"Montserrat"', 'sans-serif'],
+                    },
+                    letterSpacing: {
+                        'editorial': '0.22em',
+                        'luxury': '0.15em',
+                        'wide-sm': '0.1em',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Estilos personalizados y reglas de impresión (PDF) -->
+    <style>
+        /* Ajustes tipográficos y transiciones suaves */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #111111;
+            background-color: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .font-editorial {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+        }
+
+        /* Botón estilo Estée Lauder (Rectangular, borde fino, inversión suave) */
+        .btn-el-primary {
+            background-color: #041E42;
+            color: #FFFFFF;
+            border: 1px solid #041E42;
+            letter-spacing: 0.16em;
+            font-size: 0.72rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .btn-el-primary:hover {
+            background-color: #FFFFFF;
+            color: #041E42;
+        }
+
+        .btn-el-outline {
+            background-color: transparent;
+            color: #041E42;
+            border: 1px solid #041E42;
+            letter-spacing: 0.16em;
+            font-size: 0.72rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .btn-el-outline:hover {
+            background-color: #041E42;
+            color: #FFFFFF;
+        }
+
+        /* Subrayado animado para enlaces del menú */
+        .nav-link {
+            position: relative;
+            letter-spacing: 0.15em;
+            font-size: 0.7rem;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -4px;
+            left: 50%;
+            background-color: #041E42;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Animación de entrada sutil al hacer scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Optimización impecable para exportar a PDF / Imprimir */
+        @media print {
+            @page {
+                margin: 1.2cm;
+                size: A4 portrait;
+            }
+            body {
+                background: #FFFFFF !important;
+                color: #111111 !important;
+                font-size: 10pt;
+            }
+            .no-print {
+                display: none !important;
+            }
+            header {
+                position: static !important;
+                border-bottom: 1px solid #041E42 !important;
+                padding-bottom: 12px !important;
+            }
+            section {
+                padding-top: 1.5rem !important;
+                padding-bottom: 1.5rem !important;
+                page-break-inside: avoid;
+            }
+            .bg-el-cream {
+                background-color: #FAF8F5 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .bg-el-navy {
+                background-color: #041E42 !important;
+                color: #FFFFFF !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            a {
+                text-decoration: none !important;
+                color: inherit !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white text-el-charcoal selection:bg-el-navy selection:text-white">
+
+    <!-- 1. BARRA SUPERIOR EDITORIAL / PROMOCIONAL (ESTILO ESTÉE LAUDER) -->
+    <div class="bg-el-navy text-white text-center py-2.5 px-4 no-print">
+        <p class="text-[10px] sm:text-[11px] tracking-editorial uppercase font-normal">
+            Disponible para oportunidades en el sector turístico y hotelero · Jerez de la Frontera / Internacional
+        </p>
+    </div>
+
+    <!-- 2. HEADER STICKY ESTILO BOUTIQUE DE LUJO -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-el-border transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-8">
+            <!-- Fila Superior: Utilidad izquierda, Logotipo centrado, Acción PDF derecha -->
+            <div class="flex items-center justify-between py-5 md:py-6">
+                
+                <!-- Idiomas / Ubicación discreta (Desktop) -->
+                <div class="hidden md:flex items-center space-x-2 text-[10px] tracking-luxury uppercase text-el-slate w-1/4">
+                    <span class="inline-block w-1.5 h-1.5 rounded-full bg-el-gold"></span>
+                    <span>ES · IT · EN · FR · DE</span>
+                </div>
+
+                <!-- Botón Menú Móvil -->
+                <button id="mobile-menu-btn" class="md:hidden text-el-navy p-2 focus:outline-none no-print" aria-label="Abrir menú">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.2" d="M4 7h16M4 12h16M4 17h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Logotipo Central: EMMA OSTORERO -->
+                <div class="text-center flex-1">
+                    <a href="#" class="inline-block group">
+                        <span class="font-serif text-2xl sm:text-3xl md:text-4xl font-medium tracking-[0.24em] text-el-navy uppercase block leading-none">
+                            EMMA OSTORERO
+                        </span>
+                        <span class="text-[9px] sm:text-[10px] tracking-[0.3em] text-el-slate uppercase mt-1.5 block">
+                            Hospitality &amp; Tourism Management
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Botón Imprimir / Guardar PDF -->
+                <div class="flex justify-end md:w-1/4 no-print">
+                    <button onclick="window.print()" class="btn-el-outline px-3 py-2 sm:px-4 sm:py-2.5 flex items-center gap-2 cursor-pointer" title="Guardar como PDF o Imprimir">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="square" stroke-width="1.4" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+                        </svg>
+                        <span class="hidden sm:inline">Guardar PDF</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Navegación Editorial Horizontal (Desktop) -->
+            <nav class="hidden md:flex justify-center items-center space-x-10 py-3 border-t border-el-border/70 no-print" aria-label="Navegación principal">
+                <a href="#perfil" class="nav-link text-el-charcoal hover:text-el-navy">Perfil</a>
+                <a href="#experiencia" class="nav-link text-el-charcoal hover:text-el-navy">Experiencia</a>
+                <a href="#educacion" class="nav-link text-el-charcoal hover:text-el-navy">Educación</a>
+                <a href="#competencias" class="nav-link text-el-charcoal hover:text-el-navy">Idiomas &amp; Competencias</a>
+                <a href="#contacto" class="nav-link text-el-charcoal hover:text-el-navy">Contacto</a>
+            </nav>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-el-cream border-t border-el-border px-6 py-6 space-y-4 no-print">
+            <a href="#perfil" class="mobile-nav-link block text-xs tracking-luxury uppercase text-el-navy py-1">Perfil</a>
+            <a href="#experiencia" class="mobile-nav-link block text-xs tracking-luxury uppercase text-el-navy py-1">Experiencia Profesional</a>
+            <a href="#educacion" class="mobile-nav-link block text-xs tracking-luxury uppercase text-el-navy py-1">Formación Académica</a>
+            <a href="#competencias" class="mobile-nav-link block text-xs tracking-luxury uppercase text-el-navy py-1">Idiomas &amp; Competencias</a>
+            <a href="#contacto" class="mobile-nav-link block text-xs tracking-luxury uppercase text-el-navy py-1">Contacto</a>
+        </div>
+    </header>
+
+    <!-- 3. HERO EDITORIAL SPLIT: PRESENTACIÓN Y PERFIL -->
+    <main>
+        <section id="perfil" class="border-b border-el-border">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12">
+                
+                <!-- Columna Izquierda: Tarjeta Editorial / Monograma y Datos Personales -->
+                <div class="lg:col-span-6 bg-el-cream p-8 sm:p-12 lg:p-10 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-el-border">
+                    <div>
+                        <p class="text-[10px] tracking-editorial uppercase text-el-gold font-semibold mb-4">
+                            Dossier Profesional
+                        </p>
+                        
+                        <!-- Presentación editorial con retrato -->
+                        <div class="mx-auto w-full max-w-2xl border border-el-navy/20 bg-white p-6 sm:p-8 my-4 shadow-[0_10px_30px_rgba(4,30,66,0.03)]">
+                            <div class="flex flex-col sm:flex-row items-center sm:items-center gap-6">
+                                <div class="shrink-0 border border-el-gold/60 p-1">
+                                    <img src="imagen/foto-cv.jpg" alt="Retrato de Emma Ostorero" class="w-36 h-44 object-cover object-center">
+                                </div>
+                                <div class="text-center sm:text-left">
+                                    <h1 class="font-serif text-3xl sm:text-3xl text-el-navy tracking-luxury uppercase font-medium">
+                                        Emma Ostorero
+                                    </h1>
+                                    <div class="w-10 h-[1px] bg-el-gold mx-auto sm:mx-0 my-4"></div>
+                                    <p class="text-[11px] tracking-[0.22em] uppercase text-el-slate font-medium leading-relaxed">
+                                        Máster en Dirección Turística<br>
+                                        <span class="text-el-navy font-semibold">(En Curso)</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ficha de Datos Clave -->
+                    <div class="mt-8 pt-6 border-t border-el-border space-y-3 text-xs">
+                        <div class="flex justify-between items-baseline gap-4">
+                            <span class="uppercase tracking-wide-sm text-[10px] text-el-slate">Residencia</span>
+                            <span class="text-el-charcoal font-medium text-right">Jerez de la Frontera (Cádiz)</span>
+                        </div>
+                        <div class="flex justify-between items-baseline gap-4">
+                            <span class="uppercase tracking-wide-sm text-[10px] text-el-slate">Origen</span>
+                            <span class="text-el-charcoal font-medium text-right">Rivoli (Turín, Italia) · 20/06/2003</span>
+                        </div>
+                        <div class="flex justify-between items-baseline gap-4">
+                            <span class="uppercase tracking-wide-sm text-[10px] text-el-slate">Idiomas</span>
+                            <span class="text-el-charcoal font-medium text-right">IT · ES (C1) · EN (C1) · FR (C1) · DE (B2)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Narrativa Editorial del Perfil y Llamadas a la Acción -->
+                <div class="lg:col-span-6 p-8 sm:p-12 lg:p-16 flex flex-col justify-center bg-white">
+                    <span class="text-[11px] tracking-editorial uppercase text-el-slate mb-3 block">
+                        01 / Perfil Profesional
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] text-el-navy leading-[1.18] font-normal mb-6">
+                        Excelencia lingüística, visión estratégica en marketing y vocación internacional para la alta hospitalidad.
+                    </h2>
+                    
+                    <div class="w-16 h-[1px] bg-el-navy mb-8"></div>
+
+                    <p class="text-sm sm:text-[15px] text-el-slate leading-[1.9] font-light mb-8">
+                        Graduada en <strong class="font-medium text-el-charcoal">Traducción e Interpretación</strong>, especializada en <strong class="font-medium text-el-charcoal">Marketing y Comunicación</strong>, y actualmente cursando un <strong class="font-medium text-el-charcoal">Máster en Dirección Turística</strong>. Cuento con sólidas competencias lingüísticas y experiencia en comunicación, análisis digital, atención al cliente y entornos internacionales. Busco desarrollar mis habilidades y adquirir experiencia profesional en el sector turístico y hotelero.
+                    </p>
+
+                    <!-- Pilares de Valor (3 mini-columnas editoriales) -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 py-6 border-y border-el-border mb-10">
+                        <div>
+                            <p class="font-serif text-xl text-el-navy italic">5 Idiomas</p>
+                            <p class="text-[11px] text-el-slate mt-1 leading-relaxed">Comunicación fluida multicultural y atención internacional.</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-xl text-el-navy italic">Marketing &amp; Digital</p>
+                            <p class="text-[11px] text-el-slate mt-1 leading-relaxed">Análisis de marca, reputación online y gestión de eventos.</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-xl text-el-navy italic">Hospitality &amp; OTA</p>
+                            <p class="text-[11px] text-el-slate mt-1 leading-relaxed">Operaciones hoteleras, Loventis, MyAllocator y Booking.com.</p>
+                        </div>
+                    </div>
+
+                    <!-- Botones de Acción estilo Estée Lauder -->
+                    <div class="flex flex-wrap items-center gap-4 no-print">
+                        <a href="#contacto" class="btn-el-primary px-8 py-4 text-center">
+                            Contactar
+                        </a>
+                        <button onclick="window.print()" class="btn-el-outline px-8 py-4 text-center cursor-pointer">
+                            Descargar / Imprimir CV
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. SECCIÓN EXPERIENCIA PROFESIONAL -->
+        <section id="experiencia" class="py-20 sm:py-24 px-4 sm:px-8 max-w-6xl mx-auto">
+            <!-- Cabecera de Sección Editorial -->
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-[10px] tracking-editorial uppercase text-el-gold font-semibold block mb-2">
+                    02 / Trayectoria
+                </span>
+                <h2 class="font-serif text-3xl sm:text-5xl text-el-navy uppercase tracking-luxury font-normal">
+                    Experiencia Profesional
+                </h2>
+                <div class="w-12 h-[1px] bg-el-navy mx-auto mt-5"></div>
+            </div>
+
+            <!-- Listado Editorial de Experiencia -->
+            <div class="divide-y divide-el-border border-t border-b border-el-border">
+
+                <!-- Item 1 -->
+                <article class="py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start hover:bg-el-cream/50 transition-colors px-4 sm:px-6 reveal">
+                    <div class="md:col-span-4">
+                        <span class="text-[11px] tracking-luxury uppercase text-el-gold font-semibold block mb-1">
+                            Enero 2026 – Actualidad
+                        </span>
+                        <p class="text-xs uppercase tracking-wide-sm text-el-slate font-medium">
+                            Studio Tre Società Benefit (B Corp)
+                        </p>
+                        <span class="inline-block mt-2 text-[10px] tracking-widest uppercase px-2.5 py-0.5 border border-el-border text-el-slate">
+                            Modalidad Remota
+                        </span>
+                    </div>
+                    <div class="md:col-span-8">
+                        <h3 class="font-serif text-2xl sm:text-[26px] text-el-navy font-medium mb-2.5">
+                            Influencer Research and Marketing Analyst
+                        </h3>
+                        <p class="text-sm text-el-slate leading-relaxed font-light">
+                            Análisis de contenidos digitales, colaboraciones y reputación online de influencers para apoyar la selección estratégica de perfiles por parte de la marca.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Item 2 -->
+                <article class="py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start hover:bg-el-cream/50 transition-colors px-4 sm:px-6 reveal">
+                    <div class="md:col-span-4">
+                        <span class="text-[11px] tracking-luxury uppercase text-el-gold font-semibold block mb-1">
+                            Marzo – Abril 2026
+                        </span>
+                        <p class="text-xs uppercase tracking-wide-sm text-el-slate font-medium">
+                            Hostel Santander · Santander
+                        </p>
+                        <span class="inline-block mt-2 text-[10px] tracking-widest uppercase px-2.5 py-0.5 border border-el-border text-el-slate">
+                            Sector Hotelero
+                        </span>
+                    </div>
+                    <div class="md:col-span-8">
+                        <h3 class="font-serif text-2xl sm:text-[26px] text-el-navy font-medium mb-2.5">
+                            Voluntariado en Hostal — Recepción y Operaciones
+                        </h3>
+                        <p class="text-sm text-el-slate leading-relaxed font-light">
+                            Recepción y atención personalizada a huéspedes internacionales, así como apoyo integral en las operaciones diarias del establecimiento, incluyendo supervisión y limpieza de zonas comunes y habitaciones.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Item 3 -->
+                <article class="py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start hover:bg-el-cream/50 transition-colors px-4 sm:px-6 reveal">
+                    <div class="md:col-span-4">
+                        <span class="text-[11px] tracking-luxury uppercase text-el-gold font-semibold block mb-1">
+                            8 – 15 Marzo 2025
+                        </span>
+                        <p class="text-xs uppercase tracking-wide-sm text-el-slate font-medium">
+                            Special Olympics World Winter Games · Turín
+                        </p>
+                        <span class="inline-block mt-2 text-[10px] tracking-widest uppercase px-2.5 py-0.5 border border-el-border text-el-slate">
+                            Evento Internacional
+                        </span>
+                    </div>
+                    <div class="md:col-span-8">
+                        <h3 class="font-serif text-2xl sm:text-[26px] text-el-navy font-medium mb-2.5">
+                            Intérprete de Inglés e Italiano
+                        </h3>
+                        <p class="text-sm text-el-slate leading-relaxed font-light">
+                            Apoyo lingüístico y logístico directo a la delegación estadounidense durante el desarrollo del evento deportivo internacional en Turín.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Item 4 -->
+                <article class="py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start hover:bg-el-cream/50 transition-colors px-4 sm:px-6 reveal">
+                    <div class="md:col-span-4">
+                        <span class="text-[11px] tracking-luxury uppercase text-el-gold font-semibold block mb-1">
+                            Septiembre – Diciembre 2024
+                        </span>
+                        <p class="text-xs uppercase tracking-wide-sm text-el-slate font-medium">
+                            Mercato Centrale Torino · Turín
+                        </p>
+                        <span class="inline-block mt-2 text-[10px] tracking-widest uppercase px-2.5 py-0.5 border border-el-border text-el-slate">
+                            Restauración &amp; Eventos
+                        </span>
+                    </div>
+                    <div class="md:col-span-8">
+                        <h3 class="font-serif text-2xl sm:text-[26px] text-el-navy font-medium mb-2.5">
+                            Prácticas Curriculares en Marketing y Gestión de Eventos
+                        </h3>
+                        <p class="text-sm text-el-slate leading-relaxed font-light">
+                            Apoyo en actividades de comunicación en el sector de la restauración gourmet y asistencia en la planificación y coordinación de eventos culturales y gastronómicos.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Item 5 -->
+                <article class="py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start hover:bg-el-cream/50 transition-colors px-4 sm:px-6 reveal">
+                    <div class="md:col-span-4">
+                        <span class="text-[11px] tracking-luxury uppercase text-el-gold font-semibold block mb-1">
+                            Veranos 2017 – Actualidad
+                        </span>
+                        <p class="text-xs uppercase tracking-wide-sm text-el-slate font-medium">
+                            Lago de Avigliana · Turín
+                        </p>
+                        <span class="inline-block mt-2 text-[10px] tracking-widest uppercase px-2.5 py-0.5 border border-el-border text-el-slate">
+                            Turismo Activo
+                        </span>
+                    </div>
+                    <div class="md:col-span-8">
+                        <h3 class="font-serif text-2xl sm:text-[26px] text-el-navy font-medium mb-2.5">
+                            Trabajo de Temporada en Negocio Familiar (Alquiler de Barcas e Hidropedales)
+                        </h3>
+                        <p class="text-sm text-el-slate leading-relaxed font-light">
+                            Atención personalizada a clientes y turistas, ofreciendo información y asistencia en varios idiomas; organización operativa del servicio y control de pagos.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Item 6: Otras Experiencias -->
+                <article class="py-8 sm:py-10 grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8 items-start hover:bg-el-cream/50 transition-colors px-4 sm:px-6 reveal">
+                    <div class="md:col-span-4">
+                        <span class="text-[11px] tracking-luxury uppercase text-el-gold font-semibold block mb-1">
+                            Diciembre 2023
+                        </span>
+                        <p class="text-xs uppercase tracking-wide-sm text-el-slate font-medium">
+                            Otras Experiencias
+                        </p>
+                    </div>
+                    <div class="md:col-span-8">
+                        <h3 class="font-serif text-2xl sm:text-[26px] text-el-navy font-medium mb-1">
+                            Simultaneous Interpreter (English &lt;&gt; Italian)
+                        </h3>
+                        <p class="text-sm text-el-slate leading-relaxed font-light">
+                            Interpretación simultánea profesional inglés-italiano en entorno internacional.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 5. SECCIÓN FORMACIÓN ACADÉMICA & MOVILIDAD -->
+        <section id="educacion" class="py-20 sm:py-24 px-4 sm:px-8 border-t border-el-border bg-white">
+            <div class="max-w-6xl mx-auto">
+                <!-- Cabecera -->
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                    <span class="text-[10px] tracking-editorial uppercase text-el-gold font-semibold block mb-2">
+                        03 / Preparación Académica
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-5xl text-el-navy uppercase tracking-luxury font-normal">
+                        Formación Académica &amp; Movilidad
+                    </h2>
+                    <div class="w-12 h-[1px] bg-el-navy mx-auto mt-5"></div>
+                </div>
+
+                <!-- Grid Editorial de 3 Columnas -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Card 1: Máster -->
+                    <div class="border border-el-border p-8 sm:p-10 flex flex-col justify-between bg-white hover:border-el-navy transition-colors reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="text-[10px] tracking-editorial uppercase text-el-gold font-semibold">
+                                    En Curso
+                                </span>
+                                <span class="font-serif italic text-el-slate text-sm">Posgrado</span>
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-[27px] text-el-navy leading-snug mb-4">
+                                Máster en Dirección Turística
+                            </h3>
+                            <div class="w-8 h-[1px] bg-el-border mb-4"></div>
+                            <p class="text-xs uppercase tracking-wide-sm text-el-charcoal font-medium mb-3">
+                                Universidad de Cádiz
+                            </p>
+                            <p class="text-xs text-el-slate leading-relaxed font-light">
+                                Campus de Jerez de la Frontera. Especialización en gestión estratégica de empresas turísticas, hospitalidad y dirección hotelera.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-el-border/70 text-[10px] tracking-luxury uppercase text-el-slate">
+                            Jerez de la Frontera, España
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Grado -->
+                    <div class="border border-el-border p-8 sm:p-10 flex flex-col justify-between bg-white hover:border-el-navy transition-colors reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="text-[10px] tracking-editorial uppercase text-el-gold font-semibold">
+                                    Julio 2025
+                                </span>
+                                <span class="font-serif italic text-el-slate text-sm">Grado Universitario</span>
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-[27px] text-el-navy leading-snug mb-4">
+                                Grado en Traducción e Interpretación
+                            </h3>
+                            <div class="w-8 h-[1px] bg-el-border mb-4"></div>
+                            <p class="text-xs uppercase tracking-wide-sm text-el-charcoal font-medium mb-3">
+                                SSML Unicollege Turín
+                            </p>
+                            <p class="text-xs text-el-slate leading-relaxed font-light">
+                                Escuela de Mediadores Lingüísticos. Especializada en <strong class="font-medium text-el-charcoal">Marketing y Comunicación</strong>. Idiomas principales: inglés y francés.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-el-border/70 text-[10px] tracking-luxury uppercase text-el-slate">
+                            Turín, Italia
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Erasmus+ -->
+                    <div class="border border-el-border p-8 sm:p-10 flex flex-col justify-between bg-white hover:border-el-navy transition-colors reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-6">
+                                <span class="text-[10px] tracking-editorial uppercase text-el-gold font-semibold">
+                                    Enero – Junio 2024
+                                </span>
+                                <span class="font-serif italic text-el-slate text-sm">Movilidad Internacional</span>
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-[27px] text-el-navy leading-snug mb-4">
+                                Programa Movilidad Erasmus+
+                            </h3>
+                            <div class="w-8 h-[1px] bg-el-border mb-4"></div>
+                            <p class="text-xs uppercase tracking-wide-sm text-el-charcoal font-medium mb-3">
+                                Universidad Católica San Antonio de Murcia (UCAM)
+                            </p>
+                            <p class="text-xs text-el-slate leading-relaxed font-light">
+                                Semestre intensivo de estudios superiores en idiomas: inglés, francés, español y alemán en entorno académico multicultural.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-el-border/70 text-[10px] tracking-luxury uppercase text-el-slate">
+                            Murcia, España
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. SECCIÓN IDIOMAS, COMPETENCIAS DIGITALES Y HABILIDADES (BLOQUE CREMA #FAF8F5) -->
+        <section id="competencias" class="bg-el-cream py-20 sm:py-24 px-4 sm:px-8 border-t border-el-border">
+            <div class="max-w-6xl mx-auto">
+                <!-- Cabecera -->
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                    <span class="text-[10px] tracking-editorial uppercase text-el-gold font-semibold block mb-2">
+                        04 / Capacidades &amp; Perfil Multilingüe
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-5xl text-el-navy uppercase tracking-luxury font-normal">
+                        Idiomas &amp; Competencias
+                    </h2>
+                    <div class="w-12 h-[1px] bg-el-navy mx-auto mt-5"></div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+                    
+                    <!-- Columna Izquierda (7 cols): Idiomas con indicadores minimalistas de lujo -->
+                    <div class="lg:col-span-7 bg-white border border-el-border p-8 sm:p-12 reveal">
+                        <h3 class="font-serif text-2xl sm:text-3xl text-el-navy mb-2">
+                            Dominio de Idiomas
+                        </h3>
+                        <p class="text-xs text-el-slate uppercase tracking-wide-sm mb-8">
+                            Certificaciones oficiales y competencia profesional
+                        </p>
+
+                        <div class="space-y-7">
+                            <!-- Italiano -->
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <span class="font-serif text-xl text-el-charcoal font-medium">Italiano</span>
+                                    <span class="text-[11px] tracking-luxury uppercase text-el-navy font-semibold">Nativo</span>
+                                </div>
+                                <div class="w-full h-[2px] bg-el-border">
+                                    <div class="h-full bg-el-navy w-full"></div>
+                                </div>
+                            </div>
+
+                            <!-- Español -->
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <span class="font-serif text-xl text-el-charcoal font-medium">Español</span>
+                                    <span class="text-[11px] tracking-luxury uppercase text-el-navy font-semibold">C1 · DELE (Instituto Cervantes)</span>
+                                </div>
+                                <div class="w-full h-[2px] bg-el-border">
+                                    <div class="h-full bg-el-navy w-[90%]"></div>
+                                </div>
+                            </div>
+
+                            <!-- Inglés -->
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <span class="font-serif text-xl text-el-charcoal font-medium">Inglés</span>
+                                    <span class="text-[11px] tracking-luxury uppercase text-el-navy font-semibold">C1 · Avanzado</span>
+                                </div>
+                                <div class="w-full h-[2px] bg-el-border">
+                                    <div class="h-full bg-el-navy w-[90%]"></div>
+                                </div>
+                            </div>
+
+                            <!-- Francés -->
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <span class="font-serif text-xl text-el-charcoal font-medium">Francés</span>
+                                    <span class="text-[11px] tracking-luxury uppercase text-el-navy font-semibold">C1 · Avanzado</span>
+                                </div>
+                                <div class="w-full h-[2px] bg-el-border">
+                                    <div class="h-full bg-el-navy w-[90%]"></div>
+                                </div>
+                            </div>
+
+                            <!-- Alemán -->
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2">
+                                    <span class="font-serif text-xl text-el-charcoal font-medium">Alemán</span>
+                                    <span class="text-[11px] tracking-luxury uppercase text-el-navy font-semibold">B2 · Goethe-Institut</span>
+                                </div>
+                                <div class="w-full h-[2px] bg-el-border">
+                                    <div class="h-full bg-el-gold w-[75%]"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha (5 cols): Competencias Digitales y Habilidades Blandas -->
+                    <div class="lg:col-span-5 space-y-8 reveal">
+                        
+                        <!-- Bloque Competencias Digitales -->
+                        <div class="bg-white border border-el-border p-8 sm:p-10">
+                            <span class="text-[10px] tracking-editorial uppercase text-el-gold font-semibold block mb-2">
+                                Tecnología &amp; Gestión
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-el-navy mb-6">
+                                Competencias Digitales
+                            </h3>
+                            
+                            <ul class="space-y-4 text-sm text-el-slate font-light">
+                                <li class="flex items-start gap-3 pb-4 border-b border-el-border/70">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-el-navy mt-2 shrink-0"></span>
+                                    <div>
+                                        <strong class="font-medium text-el-charcoal block text-xs uppercase tracking-wider mb-0.5">Software de Gestión Hotelera (PMS / Channel Manager)</strong>
+                                        Familiaridad operativa con <span class="text-el-navy font-medium">Loventis</span> y <span class="text-el-navy font-medium">MyAllocator</span>.
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3 pb-4 border-b border-el-border/70">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-el-navy mt-2 shrink-0"></span>
+                                    <div>
+                                        <strong class="font-medium text-el-charcoal block text-xs uppercase tracking-wider mb-0.5">Plataformas OTA</strong>
+                                        Gestión y optimización en <span class="text-el-navy font-medium">Booking.com</span>.
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-el-navy mt-2 shrink-0"></span>
+                                    <div>
+                                        <strong class="font-medium text-el-charcoal block text-xs uppercase tracking-wider mb-0.5">Productividad &amp; Diseño Editorial</strong>
+                                        Paquete <span class="text-el-navy font-medium">Microsoft Office</span> y <span class="text-el-navy font-medium">Canva</span>.
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Bloque Habilidades Blandas -->
+                        <div class="bg-white border border-el-border p-8 sm:p-10">
+                            <span class="text-[10px] tracking-editorial uppercase text-el-gold font-semibold block mb-2">
+                                Excelencia en el Servicio
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-3xl text-el-navy mb-6">
+                                Habilidades Blandas
+                            </h3>
+                            <div class="flex flex-wrap gap-2.5">
+                                <span class="px-4 py-2 border border-el-navy/30 bg-el-cream text-el-navy text-[11px] uppercase tracking-wide-sm font-medium">
+                                    Atención al detalle
+                                </span>
+                                <span class="px-4 py-2 border border-el-navy/30 bg-el-cream text-el-navy text-[11px] uppercase tracking-wide-sm font-medium">
+                                    Empatía
+                                </span>
+                                <span class="px-4 py-2 border border-el-navy/30 bg-el-cream text-el-navy text-[11px] uppercase tracking-wide-sm font-medium">
+                                    Adaptabilidad
+                                </span>
+                                <span class="px-4 py-2 border border-el-navy/30 bg-el-cream text-el-navy text-[11px] uppercase tracking-wide-sm font-medium">
+                                    Trabajo en equipo
+                                </span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. FOOTER DE LUJO EN AZUL MARINO PROFUNDO (#041E42) -->
+    <footer id="contacto" class="bg-el-navy text-white pt-20 pb-12 px-4 sm:px-8">
+        <div class="max-w-6xl mx-auto">
+            
+            <!-- Parte Superior del Footer: Invitación al contacto -->
+            <div class="text-center max-w-2xl mx-auto pb-16 border-b border-white/15">
+                <span class="text-[10px] tracking-editorial uppercase text-el-gold block mb-3">
+                    05 / Contacto Directo
+                </span>
+                <h2 class="font-serif text-3xl sm:text-5xl tracking-luxury uppercase font-normal text-white mb-4">
+                    Emma Ostorero
+                </h2>
+                <p class="text-xs sm:text-sm text-white/75 font-light leading-relaxed mb-8">
+                    Disponible para entrevistas, prácticas curriculares o incorporaciones en el sector hotelero, turístico y de comunicación internacional.
+                </p>
+
+                <!-- Botones Interactivos de Contacto -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 no-print">
+                    <a href="mailto:emmaostorero2@gmail.com" class="w-full sm:w-auto px-8 py-4 bg-white text-el-navy border border-white text-[11px] tracking-editorial uppercase font-medium hover:bg-transparent hover:text-white transition-all">
+                        Enviar Correo Electrónico
+                    </a>
+                    <button id="copy-email-btn" onclick="copyEmail()" class="w-full sm:w-auto px-8 py-4 bg-transparent text-white border border-white/40 text-[11px] tracking-editorial uppercase font-medium hover:border-el-gold hover:text-el-gold transition-all cursor-pointer">
+                        Copiar Email
+                    </button>
+                </div>
+
+                <!-- Mensaje de confirmación al copiar email (sin alert) -->
+                <p id="copy-feedback" class="text-[11px] tracking-luxury uppercase text-el-gold mt-4 opacity-0 transition-opacity duration-300" aria-live="polite">
+                    ✓ Dirección emmaostorero2@gmail.com copiada al portapapeles
+                </p>
+            </div>
+
+            <!-- Grid de Datos de Contacto Completos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 py-12 border-b border-white/15 text-center sm:text-left">
+                
+                <!-- Dirección -->
+                <div>
+                    <h4 class="text-[10px] tracking-editorial uppercase text-el-gold mb-2.5">Dirección Actual</h4>
+                    <p class="text-xs text-white/85 font-light leading-relaxed">
+                        Calle Molineros, 2<br>
+                        Jerez de la Frontera (Cádiz), España
+                    </p>
+                </div>
+
+                <!-- Teléfono -->
+                <div>
+                    <h4 class="text-[10px] tracking-editorial uppercase text-el-gold mb-2.5">Teléfono</h4>
+                    <p class="text-xs text-white/85 font-light">
+                        <a href="tel:+393347347153" class="hover:text-el-gold transition-colors">
+                            +39 334 734 7153
+                        </a>
+                    </p>
+                </div>
+
+                <!-- Correo Electrónico -->
+                <div>
+                    <h4 class="text-[10px] tracking-editorial uppercase text-el-gold mb-2.5">Correo Electrónico</h4>
+                    <p class="text-xs text-white/85 font-light break-all">
+                        <a href="mailto:emmaostorero2@gmail.com" class="hover:text-el-gold transition-colors">
+                            emmaostorero2@gmail.com
+                        </a>
+                    </p>
+                </div>
+
+                <!-- Lugar y Fecha de Nacimiento -->
+                <div>
+                    <h4 class="text-[10px] tracking-editorial uppercase text-el-gold mb-2.5">Nacimiento</h4>
+                    <p class="text-xs text-white/85 font-light leading-relaxed">
+                        Rivoli (Turín, Italia)<br>
+                        20 / 06 / 2003
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Pie de Página Final -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-[10px] tracking-luxury uppercase text-white/50 gap-4">
+                <p>&copy; 2026 Emma Ostorero. Todos los derechos reservados.</p>
+                <p>Curriculum Vitae · Edición Digital</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT INTERACTIVO (Menú móvil, Copiar Email, Animaciones de Scroll) -->
+    <script>
+        // 1. Control del Menú Móvil
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 2. Función para copiar el correo electrónico al portapapeles de forma segura
+        function copyEmail() {
+            const email = 'emmaostorero2@gmail.com';
+            const feedback = document.getElementById('copy-feedback');
+            const btn = document.getElementById('copy-email-btn');
+
+            // Crear un input temporal para asegurar compatibilidad total en cualquier navegador o iframe
+            const tempInput = document.createElement('input');
+            tempInput.value = email;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            tempInput.setSelectionRange(0, 99999);
+
+            try {
+                document.execCommand('copy');
+                feedback.classList.remove('opacity-0');
+                btn.textContent = '¡Email Copiado!';
+                
+                setTimeout(() => {
+                    feedback.classList.add('opacity-0');
+                    btn.textContent = 'Copiar Email';
+                }, 3500);
+            } catch (err) {
+                console.error('Error al copiar el correo:', err);
+            }
+
+            document.body.removeChild(tempInput);
+        }
+
+        // 3. Animación editorial suave (Reveal on Scroll)
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: '0px 0px -30px 0px'
+            });
+
+            reveals.forEach(el => revealOnScroll.observe(el));
+        });
+    </script>
+</body>
+</html>
